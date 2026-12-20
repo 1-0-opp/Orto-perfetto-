@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Orto Perfetto",
+    "slug": "orto-perfetto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "it.ortoperfetto.app"
+    },
+    "splash": {
+      "backgroundColor": "#F4F7F1"
+    }
+  }
+}
